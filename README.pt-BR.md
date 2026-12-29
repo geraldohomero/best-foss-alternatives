@@ -300,6 +300,7 @@ Sinta-se à vontade para [contribuir](./CONTRIBUTING.md) para a lista e [discuti
 - [Mullvad](https://mullvad.net) ⭐
 - [Proton VPN](https://protonvpn.com/) - [Ref](https://pr.tn/ref/3W6R9R3Y)
 - [RiseUp VPN](https://riseup.net/vpn) ⭐
+- [URnetwork](https://ur.io)
 - [Windscribe](https://windscribe.com/) - [Ref](https://windscribe.com/yo/49anowy7) ⭐
 - [WireGuard](https://www.wireguard.com/)
 
